@@ -1,0 +1,96 @@
+{
+  "wafers": [
+    {
+      "wafer_id": "W1",
+      "release_time": 0.0,
+      "family": "A",
+      "processing_times": {
+        "1": 8.0
+      }
+    },
+    {
+      "wafer_id": "W2",
+      "release_time": 1.0,
+      "family": "A",
+      "processing_times": {
+        "1": 9.0
+      }
+    },
+    {
+      "wafer_id": "W3",
+      "release_time": 0.0,
+      "family": "A",
+      "processing_times": {
+        "1": 7.0
+      }
+    },
+    {
+      "wafer_id": "W4",
+      "release_time": 2.0,
+      "family": "A",
+      "processing_times": {
+        "1": 10.0
+      }
+    }
+  ],
+  "stages": [
+    {
+      "stage_id": 0,
+      "operation_name": "Op1",
+      "machine_type": "standard",
+      "machine_count": 2,
+      "min_batch_size": 1,
+      "batch_capacity": 1,
+      "processing_time": 5.0,
+      "power_consumption": 3.0
+    },
+    {
+      "stage_id": 1,
+      "operation_name": "Op2",
+      "machine_type": "batch",
+      "machine_count": 2,
+      "min_batch_size": 1,
+      "batch_capacity": 3,
+      "processing_time": 8.0,
+      "power_consumption": 6.0
+    },
+    {
+      "stage_id": 2,
+      "operation_name": "Op3",
+      "machine_type": "standard",
+      "machine_count": 1,
+      "min_batch_size": 1,
+      "batch_capacity": 1,
+      "processing_time": 4.0,
+      "power_consumption": 2.0
+    }
+  ],
+  "tou_periods": [
+    {
+      "period_id": 1,
+      "start": 0.0,
+      "end": 10.0,
+      "price": 0.4
+    },
+    {
+      "period_id": 2,
+      "start": 10.0,
+      "end": 20.0,
+      "price": 1.0
+    },
+    {
+      "period_id": 3,
+      "start": 20.0,
+      "end": 40.0,
+      "price": 2.0
+    }
+  ],
+  "compatibility_matrix": {
+    "W1,W2": true,
+    "W1,W3": true,
+    "W1,W4": true,
+    "W2,W3": true,
+    "W2,W4": true,
+    "W3,W4": true
+  }
+}
