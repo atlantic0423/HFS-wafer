@@ -86,10 +86,10 @@ class MachineConfig:
     operation_index: int
     operation_name: str
     machine_type: str
-    min_batch_size: int
-    batch_capacity: int
-    processing_time: float
-    power_consumption: float
+    min_batch_size: int = 1
+    batch_capacity: int = 1
+    processing_time: float = 0.0
+    power_consumption: float = 0.0
 
 
 @dataclass

@@ -1,0 +1,208 @@
+{
+  "wafers": [
+    {
+      "wafer_id": "W1",
+      "release_time": 2.0,
+      "family": "F3",
+      "due_date": 61.0,
+      "processing_times": {
+        "0": 8.0,
+        "1": 8.0,
+        "2": 18.0,
+        "3": 16.0
+      },
+      "queue_time_limits": {}
+    },
+    {
+      "wafer_id": "W2",
+      "release_time": 4.0,
+      "family": "F1",
+      "due_date": 70.0,
+      "processing_times": {
+        "0": 8.0,
+        "1": 10.0,
+        "2": 21.0,
+        "3": 15.0
+      },
+      "queue_time_limits": {
+        "0,1": 31.0
+      }
+    },
+    {
+      "wafer_id": "W3",
+      "release_time": 0.0,
+      "family": "F2",
+      "due_date": 62.0,
+      "processing_times": {
+        "0": 8.0,
+        "1": 11.0,
+        "2": 19.0,
+        "3": 18.0
+      },
+      "queue_time_limits": {
+        "0,1": 31.0
+      }
+    },
+    {
+      "wafer_id": "W4",
+      "release_time": 2.0,
+      "family": "F1",
+      "due_date": 62.0,
+      "processing_times": {
+        "0": 8.0,
+        "1": 7.0,
+        "2": 17.0,
+        "3": 14.0
+      },
+      "queue_time_limits": {}
+    },
+    {
+      "wafer_id": "W5",
+      "release_time": 2.0,
+      "family": "F2",
+      "due_date": 57.0,
+      "processing_times": {
+        "0": 7.0,
+        "1": 8.0,
+        "2": 17.0,
+        "3": 17.0
+      },
+      "queue_time_limits": {}
+    },
+    {
+      "wafer_id": "W6",
+      "release_time": 3.0,
+      "family": "F2",
+      "due_date": 66.0,
+      "processing_times": {
+        "0": 10.0,
+        "1": 9.0,
+        "2": 21.0,
+        "3": 15.0
+      },
+      "queue_time_limits": {
+        "1,2": 36.0
+      }
+    },
+    {
+      "wafer_id": "W7",
+      "release_time": 4.0,
+      "family": "F3",
+      "due_date": 60.0,
+      "processing_times": {
+        "0": 7.0,
+        "1": 7.0,
+        "2": 19.0,
+        "3": 15.0
+      },
+      "queue_time_limits": {
+        "1,2": 37.0
+      }
+    },
+    {
+      "wafer_id": "W8",
+      "release_time": 2.0,
+      "family": "F3",
+      "due_date": 65.0,
+      "processing_times": {
+        "0": 6.0,
+        "1": 9.0,
+        "2": 19.0,
+        "3": 16.0
+      },
+      "queue_time_limits": {}
+    }
+  ],
+  "stages": [
+    {
+      "stage_id": 0,
+      "operation_name": "Op1",
+      "machine_type": "batch",
+      "machine_count": 1,
+      "min_batch_size": 1,
+      "batch_capacity": 4,
+      "processing_time": 8.0,
+      "power_consumption": 11.0
+    },
+    {
+      "stage_id": 1,
+      "operation_name": "Op2",
+      "machine_type": "batch",
+      "machine_count": 2,
+      "min_batch_size": 1,
+      "batch_capacity": 4,
+      "processing_time": 9.0,
+      "power_consumption": 8.0
+    },
+    {
+      "stage_id": 2,
+      "operation_name": "Op3",
+      "machine_type": "batch",
+      "machine_count": 3,
+      "min_batch_size": 1,
+      "batch_capacity": 2,
+      "processing_time": 19.0,
+      "power_consumption": 9.0
+    },
+    {
+      "stage_id": 3,
+      "operation_name": "Op4",
+      "machine_type": "batch",
+      "machine_count": 1,
+      "min_batch_size": 1,
+      "batch_capacity": 2,
+      "processing_time": 16.0,
+      "power_consumption": 8.0
+    }
+  ],
+  "tou_periods": [
+    {
+      "period_id": 1,
+      "start": 0.0,
+      "end": 8.0,
+      "price": 0.4
+    },
+    {
+      "period_id": 2,
+      "start": 8.0,
+      "end": 16.0,
+      "price": 1.0
+    },
+    {
+      "period_id": 3,
+      "start": 16.0,
+      "end": 24.0,
+      "price": 1.8
+    }
+  ],
+  "compatibility_matrix": {
+    "W1,W2": false,
+    "W1,W3": false,
+    "W1,W4": false,
+    "W1,W5": false,
+    "W1,W6": false,
+    "W1,W7": true,
+    "W1,W8": true,
+    "W2,W3": false,
+    "W2,W4": true,
+    "W2,W5": false,
+    "W2,W6": false,
+    "W2,W7": false,
+    "W2,W8": false,
+    "W3,W4": false,
+    "W3,W5": true,
+    "W3,W6": true,
+    "W3,W7": false,
+    "W3,W8": false,
+    "W4,W5": false,
+    "W4,W6": false,
+    "W4,W7": false,
+    "W4,W8": false,
+    "W5,W6": true,
+    "W5,W7": false,
+    "W5,W8": false,
+    "W6,W7": false,
+    "W6,W8": false,
+    "W7,W8": true
+  }
+}
